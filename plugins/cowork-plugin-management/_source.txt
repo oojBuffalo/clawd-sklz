@@ -1,0 +1,4 @@
+plugin_id: plugin_0155zZVATbJU3jHUmPP9NvMC
+category: cowork-plugin-management
+source: /Users/claw/Library/Application Support/Claude/local-agent-mode-sessions/6ac84910-b0da-46a0-9fc1-71052c659a1f/01e9cf4f-2493-4669-a30f-3fb9cb41cf87/rpm/plugin_0155zZVATbJU3jHUmPP9NvMC
+captured: 2026-06-20

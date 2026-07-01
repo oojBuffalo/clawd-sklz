@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Proprietary ("© Anthropic, PBC. All rights reserved.") office skills — intentionally
+# NOT redistributed in this public mirror. Re-capture them locally if you need them.
+anthropic-skills/skills/docx/
+anthropic-skills/skills/pdf/
+anthropic-skills/skills/pptx/
+anthropic-skills/skills/xlsx/
